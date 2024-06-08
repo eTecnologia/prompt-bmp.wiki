@@ -1,4 +1,4 @@
-**Modelo de Prompt Comparar A x B**
+**Modelo de Prompt Comparar A x B**<BR>
 Faça uma comparação entre _{Informe o primeiro item que você quer comparar}_ e _{Informe o segundo item que você quer comparar}_ mostre através de tabela comparativa que ressalte as principais diferenças e igualdades das características dos itens, use linguagem simples para facilitar o entendimento. Para finalizar de exemplos de aplicação práticas dos itens.
 
 **Exemplo de Uso do Prompt:**<BR>
