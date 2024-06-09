@@ -13,5 +13,5 @@ do conteúdo de ser para _{Coloque aqui o nível do conteúdo: leigo, intermedi�
 
 - Faça um breve tutorial de **BPM**, explique os conceitos, fundamentos, detalhes as técnicas, dê exemplos de aplicação prática e para finalizar e demonstre como integrar os processos. O nível do conteúdo de ser para leigo e a linguagem deve ser fácil entendimento. 
 
-**Opção: formato de saída da resposta**<BR>
+**Opcional: Formato de saída da resposta**<BR>
 Podemos acrescentar no final do Prompt que o formato de saída da resposta deverá ser em PDF.
