@@ -10,7 +10,7 @@ Prompts:<BR>
 
 [Explique o que é](https://github.com/eTecnologia/prompt-bmp/wiki/Explique-o-que-%C3%A9)
 
-[xplique para uma criação de 5 anos o que é](https://github.com/eTecnologia/prompt-bmp/wiki/Explique-para-uma-cria%C3%A7%C3%A3o-de-5-anos-o-que-%C3%A9/_edit)
+[Explique para uma criação de 5 anos o que é](https://github.com/eTecnologia/prompt-bmp/wiki/Explique-para-uma-cria%C3%A7%C3%A3o-de-5-anos-o-que-%C3%A9/_edit)
 
 [Faça um tutorial](https://github.com/eTecnologia/prompt-bmp/wiki/Fa%C3%A7a-um-tutorial)
 
