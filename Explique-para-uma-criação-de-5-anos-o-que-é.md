@@ -1,4 +1,4 @@
-**#Comentários:**<BR<
+**#Comentários:**<BR>
 Este Prompt faz explicação para uma criança de 5 anos de idade, de algo em detalhes e com exemplos de aplicação
 
 **Modelo de Prompt:**<BR>
