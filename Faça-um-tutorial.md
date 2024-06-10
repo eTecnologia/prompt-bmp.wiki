@@ -1,17 +1,16 @@
-**Comentário:**<BR>
-Este Prompt demonstra como o BPM-GPT cria um tutorial sobre uma temas ou assunto. Opcionalmente pode-se definir o formato de saída da resposta do BPM-GPT.
+**#Comentário:**<BR>
+Este Prompt demonstra como o BPM-GPT cria um tutorial sobre um tema ou assunto considerando o nível de conhecimento. Opcionalmente pode-se definir o formato de saída da resposta do BPM-GPT.
 
 **Modelo de Prompt:**<BR>
-Faça um breve tutorial de _{Coloque aqui qual assunto você quer o tutorial. Exemplo: DMN}_, explique os conceitos, fundamentos, detalhes as técnicas, dê 
-exemplos de aplicação prática e para finalizar e demonstre como integrar os processos _{Coloque Escreva aqui qual assunto você quer relacionar}_. O nível 
-do conteúdo de ser para _{Coloque aqui o nível do conteúdo: leigo, intermediário, avançado}_ e a linguagem deve ser fácil entendimento.
+**Modelo de Prompt:**<BR>
+Faça um breve tutorial sobre _{Coloque aqui qual assunto você quer o tutorial}_, explique os conceitos, fundamentos, detalhes as técnicas, dê 
+exemplos de aplicação prática, para pessoas com o nível de conhecimento _{Coloque aqui o nível do conteúdo: básico, intermediário, avançado}_, use uma linguagem simples e de fácil entendimento.
 
 **Exemplos de Uso do Prompt:**<BR>
-- Faça um breve tutorial de **DMN**, explique os conceitos, fundamentos, detalhes as técnicas, dê exemplos de aplicação prática e para finalizar e demonstre como integrar os processos. O nível do conteúdo de ser para leigo e a linguagem deve ser fácil entendimento.
+- Faça um breve tutorial sobre **DMN**, explique os conceitos, fundamentos, detalhes as técnicas, dê exemplos de aplicação prática, para pessoas com o nível de conhecimento **básico**, use uma linguagem simples e de fácil entendimento.
 
-- Faça um breve tutorial de **BPMN**, explique os conceitos, fundamentos, detalhes as técnicas, dê exemplos de aplicação prática e para finalizar e demonstre como integrar os processos. O nível do conteúdo de ser para leigo e a linguagem deve ser fácil entendimento.
+**Opcional: Informe o formato de saída da resposta:**<BR>
+Pode-se acrescentar no final do Prompt qual o formato de saída desejado, por exemplo: PDF. _{Gerar a resposta em um arquivo no formato {formato desejado}}_
 
-- Faça um breve tutorial de **BPM**, explique os conceitos, fundamentos, detalhes as técnicas, dê exemplos de aplicação prática e para finalizar e demonstre como integrar os processos. O nível do conteúdo de ser para leigo e a linguagem deve ser fácil entendimento. 
+- Faça um breve tutorial sobre **BPM**, explique os conceitos, fundamentos, detalhes as técnicas, dê exemplos de aplicação prática, para pessoas com o nível de conhecimento **intermediário**, use uma linguagem simples e de fácil entendimento. Gerar a resposta em um arquivo no formato PDF.
 
-**Opcional: Formato de saída da resposta**<BR>
-Podemos acrescentar no final do Prompt que o formato de saída da resposta deverá ser em PDF.
