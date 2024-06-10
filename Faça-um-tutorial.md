@@ -1,5 +1,5 @@
 **Comentário:**<BR>
-Este Prompt demonstra como o BPM-CPT cria um tutorial sobre uma temas ou assunto. Opcionalmente pode-se definir o formato de saída da resposta do BPM-GPT.
+Este Prompt demonstra como o BPM-GPT cria um tutorial sobre uma temas ou assunto. Opcionalmente pode-se definir o formato de saída da resposta do BPM-GPT.
 
 **Modelo de Prompt:**<BR>
 Faça um breve tutorial de _{Coloque aqui qual assunto você quer o tutorial. Exemplo: DMN}_, explique os conceitos, fundamentos, detalhes as técnicas, dê 
