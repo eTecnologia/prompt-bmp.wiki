@@ -45,7 +45,9 @@ Fazer uma instrução de trabalho concisa e objetiva sobre o uso de EPI na fábr
 Contexto: <BR>
 Em uma indústria metalúrgica é necessário ter a atenção especial a segurança de trabalho, pois, a fábrica possui muitos máquinas e equipamento, elementos químicos em processos produtivos tornando-se um ambiente perigoso.
 Exemplo:<BR>
- Ao descrever um processo que exige conformidade legal, deve-se levar em consideração a norma regulamentadora associado a ele. Exemplo: A NR 6  é padrão para o uso de EPI (Equipamento de Proteção Individual) no ambiente de trabalho. <BR>
+ Ao descrever um processo que exige conformidade legal, deve-se levar em consideração a norma regulamentadora associado a ele. <BR>
+Exemplo:<BR>
+ A NR 6  é padrão para o uso de EPI (Equipamento de Proteção Individual) no ambiente de trabalho. <BR>
 Instrução:<BR>
 Quais processos são indicados para garantir a entrega dos EPIs e uso deles pelos funcionários da fábrica?
 
