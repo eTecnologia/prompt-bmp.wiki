@@ -26,18 +26,17 @@ Fazer uma instrução de trabalho concisa e objetiva sobre o uso de EPI na fábr
 Contexto: <BR>
 Em uma indústria metalúrgica é necessário ter a atenção especial a segurança de trabalho, pois, a fábrica possui muitas máquinas e equipamentos, elementos químicos no processo produtivo, tornando-se um ambiente perigoso.<BR>
 Exemplos: <BR>
-- Processo de desenvolvimento de Instrução trabalho tem 3 etapas: 1º. Elaboração, 2.Aprovação pelo Gerente da Fábrica e 3º. Publicação pelo Supervisor. 
-- A Instrução de Trabalho sobre o uso de EPI (Equipamento de Proteção Individual) deverá ser baseada na NR 6. <BR>
+ Processo de desenvolvimento de Instrução trabalho tem 3 etapas: 1º. Elaboração, 2.Aprovação pelo Gerente da Fábrica e 3º. Publicação pelo Supervisor. 
+ A Instrução de Trabalho sobre o uso de EPI (Equipamento de Proteção Individual) deverá ser baseada na NR 6. <BR>
 Instrução:<BR>
 Fazer uma instrução de trabalho concisa e objetiva sobre o uso de EPI na fábrica que no tamanho máximo de uma lauda.
-
 
 **Prompt EPI com Gestão de Documento (aprovação e publicação) + Saída Word**<BR>
 Contexto: <BR>
 Em uma indústria metalúrgica é necessário ter a atenção especial a segurança de trabalho, pois, a fábrica possui muitas máquinas e equipamentos, elementos químicos no processo produtivo, tornando-se um ambiente perigoso.<BR>
 Exemplos: <BR>
-- Processo de desenvolvimento de Instrução trabalho tem 3 etapas: 1º. Elaboração, 2.Aprovação pelo Gerente da Fábrica e 3º. Publicação pelo Supervisor. 
-- A Instrução de Trabalho sobre o uso de EPI (Equipamento de Proteção Individual) deverá ser baseada na NR 6. <BR>
+ Processo de desenvolvimento de Instrução trabalho tem 3 etapas: 1º. Elaboração, 2.Aprovação pelo Gerente da Fábrica e 3º. Publicação pelo Supervisor. 
+ A Instrução de Trabalho sobre o uso de EPI (Equipamento de Proteção Individual) deverá ser baseada na NR 6. <BR>
 Instrução:<BR>
 Fazer uma instrução de trabalho concisa e objetiva sobre o uso de EPI na fábrica que no tamanho máximo de uma lauda. Gerar a instrução no formato docx (word).
 
@@ -46,7 +45,7 @@ Fazer uma instrução de trabalho concisa e objetiva sobre o uso de EPI na fábr
 Contexto: <BR>
 Em uma indústria metalúrgica é necessário ter a atenção especial a segurança de trabalho, pois, a fábrica possui muitos máquinas e equipamento, elementos químicos em processos produtivos tornando-se um ambiente perigoso.
 Exemplo:<BR>
-- Ao descrever um processo que exige conformidade legal, deve-se levar em consideração a norma regulamentadora associado a ele. Exemplo: A NR 6  é padrão para o uso de EPI (Equipamento de Proteção Individual) no ambiente de trabalho. 
+ Ao descrever um processo que exige conformidade legal, deve-se levar em consideração a norma regulamentadora associado a ele. Exemplo: A NR 6  é padrão para o uso de EPI (Equipamento de Proteção Individual) no ambiente de trabalho. <BR>
 Instrução:<BR>
 Quais processos são indicados para garantir a entrega dos EPIs e uso deles pelos funcionários da fábrica?
 
@@ -54,7 +53,7 @@ Quais processos são indicados para garantir a entrega dos EPIs e uso deles pelo
 Contexto: <BR>
 Em uma indústria metalúrgica é necessário ter a atenção especial a segurança de trabalho, pois, a fábrica possui muitos máquinas e equipamento, elementos químicos em processos produtivos tornando-se um ambiente perigoso.<BR>
 Exemplo:<BR> 
-- Ao descrever um processo que exige conformidade legal, deve-se levar em consideração a norma regulamentadora associado a ele. Exemplo: A NR 6  é padrão para o uso de EPI (Equipamento de Proteção Individual) no ambiente de trabalho. 
+ Ao descrever um processo que exige conformidade legal, deve-se levar em consideração a norma regulamentadora associado a ele. Exemplo: A NR 6  é padrão para o uso de EPI (Equipamento de Proteção Individual) no ambiente de trabalho. <BR>
 Instrução:<BR>
 Fazer a descrição do processo de Distribuição de EPI para os funcionários da fábrica.<BR>
 
@@ -65,12 +64,12 @@ Opcional: Gerar a descrição em uma arquivo no formato XPDL e depois podemos im
 Contexto:<BR> 
 Processo de Análise de Crédito geralmente envolve um encadeamento decisões (validações) para mitigar o risco de inadimplência.<BR>
 Exemplos:<BR> 
-- Ao descrever um processo com encadeamento de decisões (validações) normalmente utilizamos uma árvore de decisão para representar tal encadeamento.
+ Ao descrever um processo com encadeamento de decisões (validações) normalmente utilizamos uma árvore de decisão para representar tal encadeamento.<BR>
 Instrução:<BR>
 Fazer uma árvore de decisão no Processo de Análise de Crédito para representar a situação: o cliente deve ser adimplente, ter renda mensal maior que 10 mil reais e possuir um score de crédito acima de 900 pontos. Gerar a saída no formato tabela.
 
 
-<B>Prompt Melhoria de Processo: Pizzaria<B><BR>
+<B>Prompt Melhoria de Processo: Pizzaria</B><BR>
 Contexto:<BR>
 Em uma pizzaria o lead time, o tempo médio de entrega de pedido é de 30 minutos. Cycle Time da preparação do pedido é de 15 minutos e de 15 minutos para entrega. Considerando que as entregas são feitas em um raio de até 3km da Pizzaria, existem três entregadores, em cada entrega é atendido até 3 pedidos por vez.<BR>
 Instruções:<BR>
